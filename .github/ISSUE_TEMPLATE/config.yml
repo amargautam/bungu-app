@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Documentation
+    url: https://bungu.app/docs
+    about: How every feature works — shortcuts, AI chat, git, privacy.
+  - name: Download
+    url: https://bungu.app/download
+    about: The latest version of Bungu for Mac.

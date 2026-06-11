@@ -1,0 +1,45 @@
+name: Bug report
+description: Something in Bungu doesn't work the way it should.
+labels: ["bug"]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: Bungu version
+      description: Bungu → About Bungu in the menu bar.
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: input
+    id: macos
+    attributes:
+      label: macOS version
+      placeholder: "macOS 15.2"
+    validations:
+      required: true
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What did you do, and what went wrong?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open a workspace folder
+        2. …
+    validations:
+      required: false
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect instead?
+    validations:
+      required: false
+  - type: markdown
+    attributes:
+      value: |
+        Tip: you can also file a report from inside the app — type `/report` in the chat pane. It attaches sanitized logs automatically.
